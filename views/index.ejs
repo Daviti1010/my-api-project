@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jokes</title>
+    <link rel="stylesheet" type="text/css" href="styles/main.css">
+
+</head>
+<body>
+    <% if (delivery === null)  { %>
+        <h1><%= joke %></h1>
+    <% } else { %> 
+        <h1><%= setup %></h1>
+        <div class="btn-class">
+            <button class="reveal-button" onclick="document.getElementById('delivery').style.display='block'">?</button>
+            <h2 id="delivery" style="display:none;"><%= delivery %></h2>
+        </div>
+    <% } %>
+
+
+
+</body>
+</html>
